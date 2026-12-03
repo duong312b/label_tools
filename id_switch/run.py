@@ -31,7 +31,7 @@ try:
     import yaml
     from tqdm import tqdm
 except ImportError as e:
-    sys.exit(f"Missing dependency ({e.name}): pip install -r id_switch/requirements.txt")
+    sys.exit(f"Missing dependency ({e.name}): pip install -r requirements.txt")
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 
