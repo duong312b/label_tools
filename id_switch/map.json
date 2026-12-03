@@ -1,0 +1,12 @@
+{
+    "old_id" : {
+        "car" : 0,
+        "bike" : 1,
+        "bus" : 2
+    },
+    "new_id" : {
+        "car" : 1,
+        "bike" : 0,
+        "bus" : 2
+    }
+}
